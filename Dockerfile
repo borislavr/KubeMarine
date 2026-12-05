@@ -11,7 +11,7 @@ RUN go mod download && \
     GOOS=linux CGO_ENABLED=1 go build -ldflags="-linkmode external -extldflags='-static'" -o ipip_check -buildvcs=false && \
     gzip ipip_check
 
-FROM alpine:3.23.3 AS helm-downloader
+FROM alpine:3.25.0 AS helm-downloader
 ARG HELM_VERSION=v3.22.0
 ADD https://get.helm.sh/helm-${HELM_VERSION}-linux-amd64.tar.gz /tmp/helm.tar.gz
 RUN tar -xzf /tmp/helm.tar.gz -C /tmp \
