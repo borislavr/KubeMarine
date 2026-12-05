@@ -18,7 +18,7 @@ RUN tar -xzf /tmp/helm.tar.gz -C /tmp \
     && mv /tmp/linux-amd64/helm /helm \
     && chmod +x /helm
 
-FROM python:3.13-slim-trixie AS python-build
+FROM python:3.15-slim-trixie AS python-build
 
 ARG BUILD_TYPE
 
