@@ -46,7 +46,7 @@ dependencies = [
     "jsonschema==4.22.*",
     "referencing==0.35.*",
     "typing_extensions==4.15.*",
-    "pathvalidate==3.2.*",
+    "pathvalidate==3.3.*",
     "useful_types==0.2.*",
     "packaging==24.1.*"
 ]
